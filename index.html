@@ -17,13 +17,22 @@
 <a class="skip" href="#main">Skip to content</a>
 <header><a class="name" href="index.html">Merit Oriaghemuoria</a><nav aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="#work">Projects</a><a href="resume-page.html">Resume</a></nav></header>
 <main id="main">
-<section class="hi">
-  <img src="img/merit.webp" width="720" height="720" alt="Merit in a black blazer">
-  <div><h1>Software engineer for health tech</h1>
-  <p>I build clear, useful software for healthcare and public services. Based in Surrey, BC.</p></div>
+<section class="first" id="top">
+  <div class="hi">
+    <img src="img/merit.webp" width="720" height="720" alt="Merit in a black blazer">
+    <div><h1><span>Hi, my name is</span> <span>Merit Oriaghemuoria.</span></h1>
+    <p>I am a software engineer with 5 years of experience. I build clear, useful software for healthcare and public services.</p>
+    <p>For fun, I travel. So far that includes Santorini, Marrakech and Banff.</p></div>
+  </div>
+  <ul class="list" aria-label="Work">
+    <li><a href="demo.html">Caseload dashboard</a><span>A small demo inspired by my NHS work</span></li>
+    <li><b>ETH10K</b><span>An online marketplace in Nigeria</span></li>
+    <li><b>Rhondda Cynon Taff Council</b><span>Moved web services to a new platform</span></li>
+  </ul>
 </section>
-<section id="work"><h2>Projects</h2><ul id="projects"></ul></section>
-<section id="contact"><h2>Contact</h2>
+<section id="work"><div class="bar"><h2>Projects</h2><button type="button" class="more" id="more" aria-expanded="false" aria-controls="projects"></button></div><ul id="projects"></ul></section>
+</main>
+<footer id="contact"><h2>Contact</h2>
   <p class="links"><a href="mailto:meritoriaghe@gmail.com">Email</a><a href="https://www.linkedin.com/in/merit-oriaghemuoria">LinkedIn</a><a href="https://github.com/Toriiaa">GitHub</a></p>
   <details class="fold"><summary>Send a message here</summary><form name="contact" method="POST" data-netlify="true" netlify-honeypot="company-site" id="cform">
     <input type="hidden" name="form-name" value="contact"><p hidden><label>Leave this empty <input name="company-site"></label></p>
@@ -32,7 +41,6 @@
     <label for="cm">Message</label><textarea id="cm" name="message" rows="5" required></textarea>
     <button class="btn">Send message</button><p id="cs" role="status"></p>
   </form></details>
-</section>
-</main>
+</footer>
 <script src="js/projects.js"></script><script src="js/resume.js"></script><script src="js/contact.js"></script>
 </body></html>
