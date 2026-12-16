@@ -21,6 +21,12 @@ const PROJECTS = [
     link: "demo.html",
   },
   {
+    name: "School dashboard",
+    about: "Classes, deadlines and study cards",
+    shot: "shot-school",
+    link: "",
+  },
+  {
     name: "ETH10K",
     about: "Online marketplace in Nigeria",
     shot: "shot-eth10k",
