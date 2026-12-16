@@ -10,7 +10,7 @@ const ANSWERS = [
   [/lead|led |team|manag|mentor|scrum|agile/, () => "I led a team of 10 at TEVC Concept that delivered more than 30 websites. I also led a council’s move to a new platform using agile methods, and mentored junior developers at ETH10K.", "Have you led a team?"],
   [/react|javascript|front ?end|web|html|css|eth10k|e-?commerce/, () => `JavaScript and React run through most of my work. At ETH10K I built the e-commerce platform for a multivendor marketplace, and at ${job(1).org} I built responsive web applications.`, "What have you built in React?"],
   [/\bai\b|artificial|machine learning|python/, () => "I’ve studied software engineering with a focus on artificial intelligence at Centennial College, and Python is one of the languages I use.", "Do you work with AI?"],
-  [/stud|degree|educat|school|msc|universit|college|qualif/, () => `I hold an MSc in Computing and Information Systems from the University of South Wales. I’ve also completed ${R.education[1][0].replace(" coursework", "")} coursework at Centennial College.`, "What did you study?"],
+  [/stud|degree|educat|school|msc|universit|college|qualif/, () => `I hold an MSc in Computing and Information Systems from the University of South Wales. I’ve also completed ${R.education[2][0].replace(" coursework", "")} coursework at Centennial College, and I’m a Practical Nursing student at Stenberg College.`, "What did you study?"],
   [/certif|aws|cloud|cisco|security/, () => `My certificates: ${R.certificates.join("; ")}.`],
   [/skill|tools?|languages?|stack|technolog/, () => R.skills.map(([t, w]) => `${t}: ${w}.`).join(" ")],
   [/where|located|location|based|live|canada|vancouver|surrey/, () => `I’m based in ${R.place}.`],

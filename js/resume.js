@@ -60,6 +60,7 @@ window.RESUME = {
     },
   ],
   education: [
+    ["Practical Nursing student (LPN program)", "Stenberg College, BC"],
     ["MSc Computing and Information Systems", "University of South Wales, UK"],
     ["Software Engineering (Artificial Intelligence) coursework", "Centennial College, Canada"],
     ["Diploma in Health Care Assistant (Acute)", "Western Community College, Surrey, BC"],
