@@ -20,13 +20,15 @@ main{max-width:680px;padding-top:clamp(36px,8vw,72px)}section{margin-top:52px}se
 /* Project cards: 3 in a row, 2 on phones */
 #projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 28px}
 .card{display:block;color:var(--soft);text-decoration:none;font-size:16px;line-height:1.45}.card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:10px}.card b{display:block;margin-top:10px;font-size:17px;font-weight:600;color:var(--ink)}a.card b{color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}a.card:hover img{border-color:var(--accent)}
-/* Home sections fill 60 to 80 percent of the screen, depending on its size */
+/* Home: the first section fills 60 percent of the screen, Projects 60 to 80 depending on its size */
 .home main{max-width:none;padding-top:0}.home section{min-height:60vh;min-height:60svh;margin:0;padding:20px 0;display:flex;flex-direction:column;justify-content:center}.home h2{font-size:24px;margin-bottom:14px}
-.first .hi p{margin-top:8px}.first .list{margin-top:30px}.first .list li{padding:10px 0}#projects li[hidden]{display:none}
+.first .hi p{margin-top:8px}.first .list{margin-top:24px}.first .list li{padding:10px 0}#projects li[hidden]{display:none}
 @media(min-width:700px){.home section{min-height:70vh}.home .hi{gap:40px}.home .hi img{width:190px;height:190px}.home h1{font-size:42px}.home .hi p{font-size:19px;max-width:36em}}
 @media(min-width:700px) and (min-height:900px){.home section{min-height:80vh}.home .hi img{width:240px;height:240px}.home h1{font-size:52px}}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:26px}footer form{max-width:560px}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:10px}.home .bar h2{margin:0}
+.home section.first{min-height:60vh;min-height:60svh;padding:12px 0}
+.home #work{scroll-margin-top:10px}
 /* Entrance: plays once when the page opens */
 @media(prefers-reduced-motion:no-preference){
 .hi img{animation:pop .9s cubic-bezier(.2,.9,.25,1.15) both}
